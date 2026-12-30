@@ -1,0 +1,18 @@
+# Local scan outputs and private inventory
+FinchReports/
+*.html
+*.json
+*.jsonl
+*.csv
+*.log
+*.zip
+*.nupkg
+*.asar
+*.bin
+.env
+.env.*
+__pycache__/
+*.py[cod]
+.venv/
+.vscode/
+.idea/
